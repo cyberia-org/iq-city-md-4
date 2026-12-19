@@ -1,0 +1,8 @@
+[package]
+name = "md4-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core tower guide and visit-notes engine for MD4 (IQ City), Durgapur"
+
+[dependencies]
