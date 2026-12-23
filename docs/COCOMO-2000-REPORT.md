@@ -2,7 +2,7 @@
 
 - **Repository:** https://github.com/cyberia-org/iq-city-md-4
 - **Web Report (GitHub Pages):** https://cyberia-org.github.io/iq-city-md-4/cocomo.html
-- **Reference: [Google Maps listing](https://maps.app.goo.gl/qnhPsbDBAJ73W3dP9?g_st=ac).**
+- **Reference: [Google Maps listing](https://maps.app.goo.gl/qnhPsbDBAJ73W3dP9?g_st=ac).**************
 - **Model:** COCOMO II.2000 Post-Architecture (Nominal, Classical Calibrated, AI-Tools Calibrated) & Basic COCOMO 81
 - **Exchange Rate:** `85 INR = 1 USD` (loaded annual rate `$11,257.20/PM`, `152 hrs/PM`)
 - **Excluded From SLOC:** `.git/`, `target/`, `pkg/`, `Cargo.lock`, `COCOMO-2000-REPORT.md`, `web/cocomo.html`, binary assets
@@ -55,3 +55,36 @@
 | **COCOMO II.2000 — Nominal** | **1.16 PM** · 3.84 mo · **$13,016** (`11,06,357 INR`) | 1.37 PM · 4.06 mo · **$15,477** (`13,15,553 INR`) |
 | **COCOMO II.2000 — Classical Calibrated** | **0.57 PM** · 3.10 mo · **$6,433** (`5,46,780 INR`) | 0.67 PM · 3.25 mo · **$7,560** (`6,42,624 INR`) |
 | **COCOMO II.2000 — AI-Tools Calibrated** | **0.27 PM** · 2.50 mo · **$3,006** (`2,55,549 INR`) | 0.31 PM · 2.61 mo · **$3,498** (`2,97,360 INR`) |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **5** attributed AI session(s) and enriched via `gh` for `cyberia-org/iq-city-md-4`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/iq-city-md-4`](https://github.com/cyberia-org/iq-city-md-4) (Public, `37 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **5** |
+| **Deduplicated Brain Data** | **0.20 MB** (`200.3 KB`) |
+| **Raw Brain On-Disk Footprint** | 0.44 MB (`448.2 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **9,539** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `0.47 KB/SLOC` (`22.3 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `5.41x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$3,006** (`2,55,549 INR`, `0.27 PM`) |
+| **Brain-Weighted Pro LLM Allocation (0.23% share)** | **$1** (`69 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 71.6 KB | 0.07 MB | 35.7% |
+| Steps, Tasks & Messages | 26.2 KB | 0.03 MB | 13.1% |
+| Scratch Scripts (`scratch/`) | 37.7 KB | 0.04 MB | 18.8% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 64.8 KB | 0.06 MB | 32.4% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
